@@ -1,0 +1,12 @@
+
+{
+  "name": "Orthodox Media",
+  "short_name": "Orthodox Media",
+  "description": "Orthodox Ethiopian hymns and media",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}
