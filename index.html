@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17110d">
+  <title>የመዝሙር መተግበሪያ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app-shell">
+
+    <!-- Header -->
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Logo" class="logo">
+        <div>
+          <span class="eyebrow">ቅዱሳት አባቶች ስብከት</span>
+          <h1>የመዝሙር መተግበሪያ</h1>
+        </div>
+      </div>
+      <button class="round-btn" id="themeToggle">☼</button>
+    </header>
+
+    <main>
+
+      <!-- Home Page -->
+      <section id="homePage" class="page active">
+
+        <!-- Search -->
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="መዝሙር ፈልግ..."
+          >
+          <button id="filterBtn" class="filter-btn">☷</button>
+        </div>
+
+        <!-- Welcome Banner -->
+        <section class="hero">
+          <div class="hero-symbol">♧</div>
+
+          <div class="hero-copy">
+            <h2>እንኳን በደህና መጡ</h2>
+            <p>
+              ለኦርቶዶክስ አማኞች የተዘጋጀ
+              የመዝሙር ቤት
+            </p>
+          </div>
+
+          <button class="hero-arrow" id="heroExplore">
+            ➜
+          </button>
+        </section>
+
+        <!-- Categories -->
+        <div class="section-heading">
+          <h2>ምድቦች</h2>
+          <button class="text-link" data-page="categories">
+            ሁሉንም ⟶
+          </button>
+        </div>
+
+        <div class="horizontal-cards" id="featuredCards">
+        </div>
+
+        <!-- Recently Added -->
+        <h2 class="section-title">
+          በቅርቡ የተጨመሩ
+        </h2>
+
+        <div class="horizontal-cards recent" id="recentCards">
+        </div>
+
+      </section>
+
+      <!-- Categories Page -->
+      <section id="categoriesPage" class="page">
+
+        <div class="page-title-row">
+          <div>
+            <h2>ምድቦች</h2>
+            <p>Categories</p>
+          </div>
+
+          <button class="round-btn" id="categorySearch">
+            ⌕
+          </button>
+        </div>
+
+        <div class="category-grid" id="allCategories">
+        </div>
+
+      </section>
+
+      <!-- Favorites Page -->
+      <section id="favoritesPage" class="page">
+
+        <div class="page-title-row">
+          <div>
+            <h2>የተወደዱ</h2>
+            <p>ያስቀመጧቸው ዝማሬዎች</p>
+          </div>
+        </div>
+
+        <div id="favoriteList" class="song-list">
+        </div>
+
+      </section>
+
+      <!-- Downloads Page -->
+      <section id="downloadsPage" class="page">
+
+        <div class="page-title-row">
+          <div>
+            <h2>የወረዱ</h2>
+            <p>ከመስመር ውጭ ለማዳመጥ</p>
+          </div>
+        </div>
+
+        <div id="downloadList" class="song-list">
+        </div>
+
+      </section>
+
+      <!-- More Page -->
+      <section id="morePage" class="page">
+
+        <div class="page-title-row">
+          <div>
+            <p>More</p>
+            <h2>ተጨማሪ</h2>
+          </div>
+        </div>
+
+        <div class="profile-card">
+
+          <img src="assets/logo.png" alt="Logo">
+
+          <h2>ቅዱሳት አባቶች</h2>
+
+          <p>
+            የመዝሙር መተግበሪያ ·
+            ስሪት 1.0
+          </p>
+
+        </div>
+
+        <div class="settings-list">
+
+          <button id="themeRow">
+            <span class="setting-icon">☾</span>
+            <span>ገጽታ (Theme)</span>
+            <span class="switch" id="themeSwitch"></span>
+          </button>
+
+          <button>
+            <span class="setting-icon">♢</span>
+            <span>Admin Panel</span>
+            <span class="chevron">›</span>
+          </button>
+
+          <button data-page="favorites">
+            <span class="setting-icon">♡</span>
+            <span>የተወደዱ</span>
+            <span class="chevron">›</span>
+          </button>
+
+          <button id="shareBtn">
+            <span class="setting-icon">⌯</span>
+            <span>መተግበሪያውን አጋራ</span>
+            <span class="chevron">›</span>
+          </button>
+
+          <button id="aboutBtn">
+            <span class="setting-icon">ⓘ</span>
+            <span>ስለ መተግበሪያው</span>
+            <span class="chevron">›</span>
+          </button>
+
+        </div>
+
+        <p class="footer-note">
+          ለቅዱሳን ክብር · በፍቅር
+        </p>
+
+      </section>
+
+      <!-- Details Page -->
+      <section id="detailPage" class="page">
+
+        <button class="back-btn" id="backBtn">
+          ← ተመለስ
+        </button>
+
+        <div id="detailContent">
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+
+      <button class="nav-item active" data-page="home">
+        <span>⌂</span>
+        <small>መነሻ</small>
+      </button>
+
+      <button class="nav-item" data-page="categories">
+        <span>♫</span>
+        <small>መዝሙሮች</small>
+      </button>
+
+      <button class="nav-item" data-page="favorites">
+        <span>♡</span>
+        <small>የተወደዱ</small>
+      </button>
+
+      <button class="nav-item" data-page="downloads">
+        <span>⇩</span>
+        <small>የወረዱ</small>
+      </button>
+
+      <button class="nav-item" data-page="more">
+        <span>☰</span>
+        <small>ተጨማሪ</small>
+      </button>
+
+    </nav>
+
+  </div>
+
+  <!-- Notifications -->
+  <div class="toast" id="toast"></div>
+
+  <!-- JavaScript -->
+  <script src="app.js"></script>
+
+</body>
+<!-- Full music player -->
+<div id="miniPlayer" class="mini-player hidden">
+  <div class="mini-song-info">
+    <div class="mini-cover">♫</div>
+    <div class="mini-text">
+      <strong id="miniTitle">Song title</strong>
+      <span id="miniArtist">Artist</span>
+    </div>
+  </div>
+  
+  <div class="mini-controls">
+    <button id="miniPrev" aria-label="Previous song">⏮</button>
+    <button id="miniPlay" aria-label="Play or pause">▶</button>
+    <button id="miniNext" aria-label="Next song">⏭</button>
+  </div>
+  <div class="mini-progress">
+    <span id="miniProgress"></span>
+  </div>
+</div>
+
+<!-- Expanded player -->
+<div id="playerScreen" class="player-screen hidden">
+  <button id="closePlayer" class="player-close" aria-label="Close player">✕</button>
+  
+  <div class="player-cover">♫</div>
+  
+  <h2 id="playerTitle">Song title</h2>
+  <p id="playerArtist">Artist</p>
+  
+  <div class="player-timeline">
+    <span id="currentTime">0:00</span>
+    <input id="seekBar" type="range" min="0" max="100" value="0">
+    <span id="duration">0:00</span>
+  </div>
+  
+  <div class="player-controls">
+    <button id="prevTrack" aria-label="Previous song">⏮</button>
+    <button id="playPause" class="main-play" aria-label="Play or pause">▶</button>
+    <button id="nextTrack" aria-label="Next song">⏭</button>
+  </div>
+  
+  <div class="volume-control">
+    <span>🔈</span>
+    <input id="volumeBar" type="range" min="0" max="1" step="0.01" value="0.8">
+    <span>🔊</span>
+  </div>
+</div>
+
+<audio id="audioPlayer" preload="metadata"></audio>
+<script src="app.js"></script>
+<script src="player.js"></script>
+</html>
